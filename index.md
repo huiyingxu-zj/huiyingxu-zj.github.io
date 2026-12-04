@@ -17,6 +17,10 @@ Please drop me a message by email: <u>xhy@zjnu.edu.cn</u>
   <ol>
 
 
+<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[Symmetry' 2]</b></font> Jiaxu Wang, Chengcheng Li, Bowen Rong, <b>Huiying Xu*</b>, Hanzi Zhu, Xiaolei Zhang, Zhendong Chen, Xinzhong Zhu*: <i><u>HILE: Multi-Label Emotion Recognition via Cross-Granularity Fusion and Label-Adaptive Decisions</u></i>. <font color="green"> <b>Symmetry</b> </font>. (25 Nov 2026) (SCI Q2/中科院3区) <a href = "https://xinzhongzhu.github.io/document/HILE.pdf">[PDF]</a>  </li></p>
+  
+<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[Electronics' 2]</b></font> Xiuyuan Deng, Chengcheng Li, <b>Huiying Xu*</b>, Hongdan Gu, Wenhao Li, Xinzhong Zhu*: <i><u>SMHA: A Style-Aware Multi-Scale and Hierarchical Alignment Framework for AIGC Image Quality Assessment</u></i>. <font color="green"> <b>Electronics</b> </font>. (9 Oct 2026) (SCI Q2/中科院4区) <a href = "https://xinzhongzhu.github.io/document/SMHA.pdf">[PDF]</a>  </li></p>
+
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[ESWA' 2]</b></font> Hanjiang Lin, <b>Huiying Xu*</b>, Hongbo Li*, Wenjie Wang, Wenzhe Tan, Tao Guan, Chao Chen, Zhendong Chen, Yuexiang Zhang, Yanxue Liang, Xinzhong Zhu*, Huiling Chen, Xinwang Liu, Yun Liu, Chang Tang, Zhendong Chen, Miaomiao Li, Shanfu Lu, Yue Hu: <i><u>LiquidSR: Lightweight image super-resolution via liquid ODE-based adaptive feature update</u></i>. <font color="green"><b> Expert Systems With Applications </b></font> (28 Aug 2026) (SCI Q1/中科院1区Top) <a href = "https://xinzhongzhu.github.io/document/LiquidSR Lightweight image super-resolution via liquid ODE-based adaptive feature update.pdf">[PDF]</a>  </li></p>
 
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[Sensors' 1]</b></font> Wenjie Wang, Qian Chen, <b>Huiying Xu*</b>, Zhendong Chen, Longfei Wang, Deang Su, Xinzhong Zhu*: <i><u>Event-Triggered Adaptive Consensus Control for Nonlinear Multi-Agent Systems with Prescribed Performance and Full-State Constraints</u></i>. <font color="green"> Sensors</font> (2 Aug 2026) (SCI Q2/中科院3区) <a href = "https://xinzhongzhu.github.io/document/Event-Triggered Adaptive Consensus Control for Nonlinear Multi-Agent Systems with Prescribed Performance and Full-State Constraints.pdf">[PDF]</a>  </li></p>  
@@ -152,6 +156,9 @@ Please drop me a message by email: <u>xhy@zjnu.edu.cn</u>
   <p>
     <ol>
 
+<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[AAAI' 6]</b></font> Dong Shihao; Liu Yue; Ling Qingyao; <b> Xu Huiying</b>; Zheng Yuhui: <i><u> Detect, Purify, Correct: Robust Deep Clustering against Separability Attacks </u></i>. <font color="green"><b>AAAI 2027</b></font>. <b>(CCF Rank A)</b>  </li></p>
+      
+<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[AAAI' 5]</b></font> Dong Shihao; Liu Yue; Zhou Xiaotong; Zheng Yuhui; <b>Xu Huiying</b>; Xinzhong Zhu*: <i><u>RAC-DMVC: Reliability-Aware Contrastive Deep Multi-View Clustering Under Multi-Source Noise</u></i>. <font color="green"><b>AAAI 2026</b></font>. <b>(CCF Rank A)</b> <a href = "https://xinzhongzhu.github.io/document/RAC-DMVC.pdf">[PDF]</a> </li></p>
 
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[ICASSP' 5]</b></font> Jinkai Yao; Jiaze Jin; <b>Huiying Xu*</b>; Zeyu Wang; Xinzhong Zhu; Hongbo Li: <i><u> DYNAMICSTATE SPACEMODELSFORCROSS−MODALITYFUSION </u></i>. <font color="green"> ICASSP 2026 </font> (Apr 2026) (CCF Rank B) <a href = "https://xinzhongzhu.github.io/document/Dynamic_State_Space_Models_For_Cross__Modality_Fusion.pdf">[PDF]</a>  </li></p>
 
